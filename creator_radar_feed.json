@@ -1,6 +1,6 @@
 {
   "version": "5.0",
-  "generated_at": "2026-12-14 04:09:06",
+  "generated_at": "2026-12-16 21:32:31",
   "cloud_automation": ".github/workflows/sync_creator_videos.yml (Every Wed & Sun @ 08:00 AM EST)",
   "cadence_schedule": {
     "tier_a_fast_movers_wed_thu_sun": [
@@ -82,8 +82,8 @@
         {
           "date": "2026-12-13",
           "video_id": "rbJtGWlb06I",
-          "title": "If You Want 3x The Benefits From Creatine, Do This",
-          "views": "770,234 views (Live RSS)",
+          "title": "The Best Way to Take Creatine Has Changed (NEW Research)",
+          "views": "5,378,292 views (Live RSS)",
           "url": "https://www.youtube.com/watch?v=rbJtGWlb06I",
           "matched_keywords": [],
           "protocol_takeaway": "Auto-synced via GitHub Actions RSS (General Channel Drop)."
@@ -92,7 +92,7 @@
           "date": "2026-11-28",
           "video_id": "XblH73bzh3g",
           "title": "Should You Bulk Or Cut First? (TWINS EXPERIMENT)",
-          "views": "2,182,688 views (Live RSS)",
+          "views": "2,243,836 views (Live RSS)",
           "url": "https://www.youtube.com/watch?v=XblH73bzh3g",
           "matched_keywords": [],
           "protocol_takeaway": "Auto-synced via GitHub Actions RSS (General Channel Drop)."
@@ -101,7 +101,7 @@
           "date": "2026-11-22",
           "video_id": "OR7sDl9Psx8",
           "title": "The Best Workout Split (According To Influencers)",
-          "views": "1,387,667 views (Live RSS)",
+          "views": "1,445,894 views (Live RSS)",
           "url": "https://www.youtube.com/watch?v=OR7sDl9Psx8",
           "matched_keywords": [
             "workout",
@@ -113,7 +113,7 @@
           "date": "2026-11-15",
           "video_id": "72GH0Y1YxkM",
           "title": "What \"No Rest Days\" Does To Your Muscles",
-          "views": "3,478,561 views (Live RSS)",
+          "views": "3,693,430 views (Live RSS)",
           "url": "https://www.youtube.com/watch?v=72GH0Y1YxkM",
           "matched_keywords": [],
           "protocol_takeaway": "Auto-synced via GitHub Actions RSS (General Channel Drop)."
@@ -172,10 +172,19 @@
       ],
       "active_drops": [
         {
+          "date": "2026-12-15",
+          "video_id": "s6OGtavB_1s",
+          "title": "The video my lawyer doesn\u2019t want me to make",
+          "views": "27,069 views (Live RSS)",
+          "url": "https://www.youtube.com/watch?v=s6OGtavB_1s",
+          "matched_keywords": [],
+          "protocol_takeaway": "Auto-synced via GitHub Actions RSS (General Channel Drop)."
+        },
+        {
           "date": "2026-12-08",
           "video_id": "a2lxsZbM3uk",
           "title": "There is something I have been keeping from you...",
-          "views": "38,196 views (Live RSS)",
+          "views": "39,618 views (Live RSS)",
           "url": "https://www.youtube.com/watch?v=a2lxsZbM3uk",
           "matched_keywords": [],
           "protocol_takeaway": "Auto-synced via GitHub Actions RSS (General Channel Drop)."
@@ -184,7 +193,7 @@
           "date": "2026-12-04",
           "video_id": "ERfOoAtFIH0",
           "title": "What you REALLY need to lose weight.",
-          "views": "100,000 views (Live RSS)",
+          "views": "103,541 views (Live RSS)",
           "url": "https://www.youtube.com/watch?v=ERfOoAtFIH0",
           "matched_keywords": [],
           "protocol_takeaway": "Auto-synced via GitHub Actions RSS (General Channel Drop)."
@@ -193,7 +202,7 @@
           "date": "2026-12-01",
           "video_id": "nT9_HPJBcxo",
           "title": "You are sick and it's your choice",
-          "views": "42,617 views (Live RSS)",
+          "views": "43,091 views (Live RSS)",
           "url": "https://www.youtube.com/watch?v=nT9_HPJBcxo",
           "matched_keywords": [],
           "protocol_takeaway": "Auto-synced via GitHub Actions RSS (General Channel Drop)."
@@ -202,22 +211,10 @@
           "date": "2026-11-24",
           "video_id": "lB3f6g4njzg",
           "title": "I have been quiet for too long about this",
-          "views": "142,114 views (Live RSS)",
+          "views": "144,550 views (Live RSS)",
           "url": "https://www.youtube.com/watch?v=lB3f6g4njzg",
           "matched_keywords": [],
           "protocol_takeaway": "Auto-synced via GitHub Actions RSS (General Channel Drop)."
-        },
-        {
-          "date": "2026-11-13",
-          "video_id": "M0PpBjhUE3s",
-          "title": "Insulin Resistance: Why Fasting Fails at Night",
-          "views": "34,200 views (Live RSS)",
-          "url": "https://www.youtube.com/watch?v=M0PpBjhUE3s",
-          "matched_keywords": [
-            "fasting",
-            "insulin"
-          ],
-          "protocol_takeaway": "Auto-synced via GitHub Actions RSS (fasting, insulin)."
         }
       ]
     },
@@ -266,10 +263,19 @@
       ],
       "active_drops": [
         {
+          "date": "2026-12-14",
+          "video_id": "qMtkSRpNrZE",
+          "title": "What Really Happened In My 30 Day Biceps Case Study?",
+          "views": "932,163 views (Live RSS)",
+          "url": "https://www.youtube.com/watch?v=qMtkSRpNrZE",
+          "matched_keywords": [],
+          "protocol_takeaway": "Auto-synced via GitHub Actions RSS (General Channel Drop)."
+        },
+        {
           "date": "2026-12-06",
           "video_id": "UCUSDXJLTEM",
-          "title": "I Trained My Arms Every Day For 30 Days",
-          "views": "4,020,168 views (Live RSS)",
+          "title": "I Trained My Biceps Every Day For 30 Days",
+          "views": "4,181,757 views (Live RSS)",
           "url": "https://www.youtube.com/watch?v=UCUSDXJLTEM",
           "matched_keywords": [],
           "protocol_takeaway": "Auto-synced via GitHub Actions RSS (General Channel Drop)."
@@ -278,7 +284,7 @@
           "date": "2026-11-13",
           "video_id": "XKU_GZc6H8Y",
           "title": "How Much Do Fitness Influencers Actually Know? (Ft. Lean Beef Patty)",
-          "views": "8,503,604 views (Live RSS)",
+          "views": "8,808,407 views (Live RSS)",
           "url": "https://www.youtube.com/watch?v=XKU_GZc6H8Y",
           "matched_keywords": [],
           "protocol_takeaway": "Auto-synced via GitHub Actions RSS (General Channel Drop)."
@@ -296,13 +302,6 @@
           "title": "What Do 100 Calories Actually Look Like?",
           "views": "4.10M",
           "protocol_takeaway": "Visualizes caloric density vs. satiety volume\u2014explaining why whole-food protein/sardines/turkey sausage/guac lock in satiety at 1,150\u20131,450 kcal."
-        },
-        {
-          "date": "2026-10-08",
-          "video_id": "jn_oct08_2026",
-          "title": "The Best & Worst Peptides (Ranked) / Peptides Are Insane (Sep 28 Long-Form)",
-          "views": "3.42M (Short) / 19.17M (Long-Form)",
-          "protocol_takeaway": "Evidence audit of BPC-157, TB-500, and GH secretagogues for tendon recovery vs. natural mechanical loading + collagen."
         }
       ]
     },
@@ -339,7 +338,7 @@
           "date": "2026-12-06",
           "video_id": "waGXbO21QUk",
           "title": "How To Get Wider Biceps (It's NOT Hammer Curls!)",
-          "views": "1,318,803 views (Live RSS)",
+          "views": "1,450,169 views (Live RSS)",
           "url": "https://www.youtube.com/watch?v=waGXbO21QUk",
           "matched_keywords": [
             "bicep"
@@ -350,7 +349,7 @@
           "date": "2026-11-25",
           "video_id": "X_aguUZ4Ln0",
           "title": "The OPTIMAL Way To Train Chest for MASSIVE GROWTH!",
-          "views": "579,623 views (Live RSS)",
+          "views": "599,124 views (Live RSS)",
           "url": "https://www.youtube.com/watch?v=X_aguUZ4Ln0",
           "matched_keywords": [],
           "protocol_takeaway": "Auto-synced via GitHub Actions RSS (General Channel Drop)."
@@ -366,7 +365,7 @@
           "date": "2026-09-14",
           "video_id": "grs8Hqi6gHE",
           "title": "Is \u201cCalories In, Calories Out\u201d Bullsh*t?",
-          "views": "248,790 views (Live RSS)",
+          "views": "250,163 views (Live RSS)",
           "url": "https://www.youtube.com/watch?v=grs8Hqi6gHE",
           "matched_keywords": [],
           "protocol_takeaway": "Auto-synced via GitHub Actions RSS (General Channel Drop)."
@@ -375,7 +374,7 @@
           "date": "2026-08-30",
           "video_id": "0a6XdYShsCI",
           "title": "Muscle Growth: Why Science Is Wrong (After 3 Years)",
-          "views": "571,720 views (Live RSS)",
+          "views": "574,035 views (Live RSS)",
           "url": "https://www.youtube.com/watch?v=0a6XdYShsCI",
           "matched_keywords": [],
           "protocol_takeaway": "Auto-synced via GitHub Actions RSS (General Channel Drop)."
@@ -419,10 +418,19 @@
       ],
       "active_drops": [
         {
+          "date": "2026-12-14",
+          "video_id": "UI7Qlv-it98",
+          "title": "is rapamycin an anti-aging drug?",
+          "views": "93,121 views (Live RSS)",
+          "url": "https://www.youtube.com/watch?v=UI7Qlv-it98",
+          "matched_keywords": [],
+          "protocol_takeaway": "Auto-synced via GitHub Actions RSS (General Channel Drop)."
+        },
+        {
           "date": "2026-12-10",
           "video_id": "soPqRZp6-qc",
           "title": "what\u2019s worth it and what\u2019s not",
-          "views": "760,716 views (Live RSS)",
+          "views": "1,040,002 views (Live RSS)",
           "url": "https://www.youtube.com/watch?v=soPqRZp6-qc",
           "matched_keywords": [],
           "protocol_takeaway": "Auto-synced via GitHub Actions RSS (General Channel Drop)."
@@ -431,7 +439,7 @@
           "date": "2026-12-04",
           "video_id": "Wu_37nTmYlo",
           "title": "anything but that",
-          "views": "773,104 views (Live RSS)",
+          "views": "796,281 views (Live RSS)",
           "url": "https://www.youtube.com/watch?v=Wu_37nTmYlo",
           "matched_keywords": [],
           "protocol_takeaway": "Auto-synced via GitHub Actions RSS (General Channel Drop)."
@@ -440,7 +448,7 @@
           "date": "2026-12-03",
           "video_id": "xfUWHfopKsA",
           "title": "hustle culture is a lie",
-          "views": "469,096 views (Live RSS)",
+          "views": "499,406 views (Live RSS)",
           "url": "https://www.youtube.com/watch?v=xfUWHfopKsA",
           "matched_keywords": [],
           "protocol_takeaway": "Auto-synced via GitHub Actions RSS (General Channel Drop)."
@@ -449,21 +457,12 @@
           "date": "2026-12-01",
           "video_id": "kJ2pTRplYQ4",
           "title": "final food 4 hours before sleep",
-          "views": "470,326 views (Live RSS)",
+          "views": "512,061 views (Live RSS)",
           "url": "https://www.youtube.com/watch?v=kJ2pTRplYQ4",
           "matched_keywords": [
             "sleep"
           ],
           "protocol_takeaway": "Auto-synced via GitHub Actions RSS (sleep)."
-        },
-        {
-          "date": "2026-11-23",
-          "video_id": "MZOAsT4LnY8",
-          "title": "Go to BED",
-          "views": "283,294 views (Live RSS)",
-          "url": "https://www.youtube.com/watch?v=MZOAsT4LnY8",
-          "matched_keywords": [],
-          "protocol_takeaway": "Auto-synced via GitHub Actions RSS (General Channel Drop)."
         }
       ]
     },
@@ -516,10 +515,19 @@
       ],
       "active_drops": [
         {
+          "date": "2026-12-14",
+          "video_id": "12IVOM1pccw",
+          "title": "No.1 Christianity Expert: They're Lying About Jesus, I Have The Evidence! | Dr Jeremiah Johnston",
+          "views": "5,577,135 views (Live RSS)",
+          "url": "https://www.youtube.com/watch?v=12IVOM1pccw",
+          "matched_keywords": [],
+          "protocol_takeaway": "Auto-synced via GitHub Actions RSS (General Channel Drop)."
+        },
+        {
           "date": "2026-12-10",
           "video_id": "oGv_Taypfro",
           "title": "AJ AND FURY FOUGHT FOR A ROLEX?!",
-          "views": "377,527 views (Live RSS)",
+          "views": "391,611 views (Live RSS)",
           "url": "https://www.youtube.com/watch?v=oGv_Taypfro",
           "matched_keywords": [],
           "protocol_takeaway": "Auto-synced via GitHub Actions RSS (General Channel Drop)."
@@ -528,7 +536,7 @@
           "date": "2026-12-09",
           "video_id": "lSlMXQ8LeVE",
           "title": "WHY DID FURY RETURN TO BOXING?",
-          "views": "47,636 views (Live RSS)",
+          "views": "52,239 views (Live RSS)",
           "url": "https://www.youtube.com/watch?v=lSlMXQ8LeVE",
           "matched_keywords": [],
           "protocol_takeaway": "Auto-synced via GitHub Actions RSS (General Channel Drop)."
@@ -537,7 +545,7 @@
           "date": "2026-12-09",
           "video_id": "_0wUOn2Vhuw",
           "title": "\"I'M GOING TO KNOCK YOU OUT\"",
-          "views": "61,413 views (Live RSS)",
+          "views": "65,391 views (Live RSS)",
           "url": "https://www.youtube.com/watch?v=_0wUOn2Vhuw",
           "matched_keywords": [],
           "protocol_takeaway": "Auto-synced via GitHub Actions RSS (General Channel Drop)."
@@ -546,17 +554,8 @@
           "date": "2026-12-09",
           "video_id": "GfzOnhAAk48",
           "title": "Tyson Fury & Anthony Joshua: The Unfiltered Sit-Down They Thought Would Never Happen!",
-          "views": "6,110,397 views (Live RSS)",
+          "views": "6,205,135 views (Live RSS)",
           "url": "https://www.youtube.com/watch?v=GfzOnhAAk48",
-          "matched_keywords": [],
-          "protocol_takeaway": "Auto-synced via GitHub Actions RSS (General Channel Drop)."
-        },
-        {
-          "date": "2026-12-08",
-          "video_id": "NBbZhhkQXrs",
-          "title": "COULD $5 CHANGE YOUR LIFE?",
-          "views": "179,040 views (Live RSS)",
-          "url": "https://www.youtube.com/watch?v=NBbZhhkQXrs",
           "matched_keywords": [],
           "protocol_takeaway": "Auto-synced via GitHub Actions RSS (General Channel Drop)."
         }
@@ -611,7 +610,7 @@
           "date": "2026-12-07",
           "video_id": "RqHAbEFbTog",
           "title": "418 \u2012 Understanding arthritis: causes, diagnosis, current treatments, and emerging therapies",
-          "views": "26,449 views (Live RSS)",
+          "views": "29,142 views (Live RSS)",
           "url": "https://www.youtube.com/watch?v=RqHAbEFbTog",
           "matched_keywords": [],
           "protocol_takeaway": "Auto-synced via GitHub Actions RSS (General Channel Drop)."
@@ -620,7 +619,7 @@
           "date": "2026-11-30",
           "video_id": "iXVNe9yoIX0",
           "title": "417 \u2012 AI in healthcare: the potential to transform patient care and drug discovery, & much more",
-          "views": "30,147 views (Live RSS)",
+          "views": "30,866 views (Live RSS)",
           "url": "https://www.youtube.com/watch?v=iXVNe9yoIX0",
           "matched_keywords": [],
           "protocol_takeaway": "Auto-synced via GitHub Actions RSS (General Channel Drop)."
@@ -629,7 +628,7 @@
           "date": "2026-11-23",
           "video_id": "8WDnoTSKQzw",
           "title": "Cold therapy: pros, cons, and its impact on longevity (AMA #47 rebroadcast)",
-          "views": "17,141 views (Live RSS)",
+          "views": "17,380 views (Live RSS)",
           "url": "https://www.youtube.com/watch?v=8WDnoTSKQzw",
           "matched_keywords": [],
           "protocol_takeaway": "Auto-synced via GitHub Actions RSS (General Channel Drop)."
@@ -638,7 +637,7 @@
           "date": "2026-11-16",
           "video_id": "nYrLMyUP4S0",
           "title": "416 \u2012 The science of mitochondria: their role in health, aging, disease, and much more",
-          "views": "56,543 views (Live RSS)",
+          "views": "57,097 views (Live RSS)",
           "url": "https://www.youtube.com/watch?v=nYrLMyUP4S0",
           "matched_keywords": [],
           "protocol_takeaway": "Auto-synced via GitHub Actions RSS (General Channel Drop)."
@@ -697,10 +696,37 @@
       ],
       "active_drops": [
         {
+          "date": "2026-12-15",
+          "video_id": "3-AkTQWoj4s",
+          "title": "WHAT ACTUALLY DETERMINES IF YOUR BRAIN CAN REWIRE?",
+          "views": "190,020 views (Live RSS)",
+          "url": "https://www.youtube.com/watch?v=3-AkTQWoj4s",
+          "matched_keywords": [],
+          "protocol_takeaway": "Auto-synced via GitHub Actions RSS (General Channel Drop)."
+        },
+        {
+          "date": "2026-12-14",
+          "video_id": "kuKBOvGO_jg",
+          "title": "You Shouldn't Do Everything Your Ancestors Did | Dr. Daniel Lieberman",
+          "views": "28,533 views (Live RSS)",
+          "url": "https://www.youtube.com/watch?v=kuKBOvGO_jg",
+          "matched_keywords": [],
+          "protocol_takeaway": "Auto-synced via GitHub Actions RSS (General Channel Drop)."
+        },
+        {
+          "date": "2026-12-14",
+          "video_id": "FKK-gwyFvz8",
+          "title": "Maximize Whole-Body Health & Vigor with Science | Dr. Daniel Lieberman",
+          "views": "171,975 views (Live RSS)",
+          "url": "https://www.youtube.com/watch?v=FKK-gwyFvz8",
+          "matched_keywords": [],
+          "protocol_takeaway": "Auto-synced via GitHub Actions RSS (General Channel Drop)."
+        },
+        {
           "date": "2026-12-10",
           "video_id": "XViYVrtQgYo",
           "title": "Essentials: The Science of Meditation & Effective Meditation Practices",
-          "views": "143,813 views (Live RSS)",
+          "views": "183,025 views (Live RSS)",
           "url": "https://www.youtube.com/watch?v=XViYVrtQgYo",
           "matched_keywords": [],
           "protocol_takeaway": "Auto-synced via GitHub Actions RSS (General Channel Drop)."
@@ -709,37 +735,8 @@
           "date": "2026-12-08",
           "video_id": "93EWjJL_Lxg",
           "title": "Use Reflection to Unlock Creative Insights | Dr. Vinod Menon",
-          "views": "14,332 views (Live RSS)",
+          "views": "15,975 views (Live RSS)",
           "url": "https://www.youtube.com/watch?v=93EWjJL_Lxg",
-          "matched_keywords": [],
-          "protocol_takeaway": "Auto-synced via GitHub Actions RSS (General Channel Drop)."
-        },
-        {
-          "date": "2026-12-07",
-          "video_id": "2MVPbYbZ7ao",
-          "title": "Master Focus, Learning and Creativity | Dr. Vinod Menon",
-          "views": "202,573 views (Live RSS)",
-          "url": "https://www.youtube.com/watch?v=2MVPbYbZ7ao",
-          "matched_keywords": [],
-          "protocol_takeaway": "Auto-synced via GitHub Actions RSS (General Channel Drop)."
-        },
-        {
-          "date": "2026-12-03",
-          "video_id": "eUQrj0fTl8Y",
-          "title": "DELIBERATE COLD TO IMPROVE MEMORY (?!)",
-          "views": "55,461 views (Live RSS)",
-          "url": "https://www.youtube.com/watch?v=eUQrj0fTl8Y",
-          "matched_keywords": [
-            "cold"
-          ],
-          "protocol_takeaway": "Auto-synced via GitHub Actions RSS (cold)."
-        },
-        {
-          "date": "2026-12-03",
-          "video_id": "69dViygYEyI",
-          "title": "Essentials: How to Build Physical Fitness & Endurance | Dr. Andy Galpin",
-          "views": "112,086 views (Live RSS)",
-          "url": "https://www.youtube.com/watch?v=69dViygYEyI",
           "matched_keywords": [],
           "protocol_takeaway": "Auto-synced via GitHub Actions RSS (General Channel Drop)."
         }
@@ -799,7 +796,7 @@
           "date": "2026-11-10",
           "video_id": "OvlKr2545Ys",
           "title": "Watch my new episode with Dr. Dariush Mozaffarian",
-          "views": "4,909 views (Live RSS)",
+          "views": "4,952 views (Live RSS)",
           "url": "https://www.youtube.com/watch?v=OvlKr2545Ys",
           "matched_keywords": [],
           "protocol_takeaway": "Auto-synced via GitHub Actions RSS (General Channel Drop)."
@@ -808,7 +805,7 @@
           "date": "2026-11-10",
           "video_id": "7JeZk_J7_h4",
           "title": "The Foods You Were Told to Avoid (But Should Be Eating)",
-          "views": "188,198 views (Live RSS)",
+          "views": "192,514 views (Live RSS)",
           "url": "https://www.youtube.com/watch?v=7JeZk_J7_h4",
           "matched_keywords": [],
           "protocol_takeaway": "Auto-synced via GitHub Actions RSS (General Channel Drop)."
@@ -824,7 +821,7 @@
           "date": "2026-10-06",
           "video_id": "dK-z65v-CvA",
           "title": "Watch my new episode on the science of blueberries!",
-          "views": "7,018 views (Live RSS)",
+          "views": "7,084 views (Live RSS)",
           "url": "https://www.youtube.com/watch?v=dK-z65v-CvA",
           "matched_keywords": [],
           "protocol_takeaway": "Auto-synced via GitHub Actions RSS (General Channel Drop)."
@@ -876,10 +873,37 @@
       ],
       "active_drops": [
         {
+          "date": "2026-12-16",
+          "video_id": "Mlw84Ik-Sps",
+          "title": "Why BCAAs Are Only Part of the Muscle-Building Picture | Ben Bikman",
+          "views": "245 views (Live RSS)",
+          "url": "https://www.youtube.com/watch?v=Mlw84Ik-Sps",
+          "matched_keywords": [],
+          "protocol_takeaway": "Auto-synced via GitHub Actions RSS (General Channel Drop)."
+        },
+        {
+          "date": "2026-12-15",
+          "video_id": "llAruYSe9_U",
+          "title": "Can Muscle-Building Amino Acids Cause Diabetes? | Ben Bikman",
+          "views": "1,531 views (Live RSS)",
+          "url": "https://www.youtube.com/watch?v=llAruYSe9_U",
+          "matched_keywords": [],
+          "protocol_takeaway": "Auto-synced via GitHub Actions RSS (General Channel Drop)."
+        },
+        {
+          "date": "2026-12-14",
+          "video_id": "QAl3cjvhdMM",
+          "title": "174: Can Muscle-Building Amino Acids Cause Diabetes?",
+          "views": "20,166 views (Live RSS)",
+          "url": "https://www.youtube.com/watch?v=QAl3cjvhdMM",
+          "matched_keywords": [],
+          "protocol_takeaway": "Auto-synced via GitHub Actions RSS (General Channel Drop)."
+        },
+        {
           "date": "2026-12-10",
           "video_id": "g2UYZLzBAkU",
           "title": "Same Weight Different Calorie Burn | Ben Bikman",
-          "views": "3,386 views (Live RSS)",
+          "views": "3,772 views (Live RSS)",
           "url": "https://www.youtube.com/watch?v=g2UYZLzBAkU",
           "matched_keywords": [],
           "protocol_takeaway": "Auto-synced via GitHub Actions RSS (General Channel Drop)."
@@ -888,37 +912,8 @@
           "date": "2026-12-09",
           "video_id": "u5PFSE0vfHY",
           "title": "Muscle Does More Than Burn Calories | Ben Bikman",
-          "views": "4,620 views (Live RSS)",
+          "views": "4,946 views (Live RSS)",
           "url": "https://www.youtube.com/watch?v=u5PFSE0vfHY",
-          "matched_keywords": [],
-          "protocol_takeaway": "Auto-synced via GitHub Actions RSS (General Channel Drop)."
-        },
-        {
-          "date": "2026-12-09",
-          "video_id": "JRSAtm2Ox3k",
-          "title": "How Stress Can Change Your Appetite | Ben Bikman",
-          "views": "1,479 views (Live RSS)",
-          "url": "https://www.youtube.com/watch?v=JRSAtm2Ox3k",
-          "matched_keywords": [],
-          "protocol_takeaway": "Auto-synced via GitHub Actions RSS (General Channel Drop)."
-        },
-        {
-          "date": "2026-12-08",
-          "video_id": "faMPMZxLZCQ",
-          "title": "How Insulin Controls Stored Fat Release | Ben Bikman",
-          "views": "4,634 views (Live RSS)",
-          "url": "https://www.youtube.com/watch?v=faMPMZxLZCQ",
-          "matched_keywords": [
-            "insulin"
-          ],
-          "protocol_takeaway": "Auto-synced via GitHub Actions RSS (insulin)."
-        },
-        {
-          "date": "2026-12-08",
-          "video_id": "4y85CWOWwi8",
-          "title": "Why Hunger Can Stay Higher After Weight Loss | Ben Bikman",
-          "views": "3,158 views (Live RSS)",
-          "url": "https://www.youtube.com/watch?v=4y85CWOWwi8",
           "matched_keywords": [],
           "protocol_takeaway": "Auto-synced via GitHub Actions RSS (General Channel Drop)."
         }
@@ -1051,49 +1046,49 @@
       ],
       "active_drops": [
         {
-          "date": "2026-12-13",
-          "video_id": "aww3BFi4zJg",
-          "title": "Would You Trust These Smith Machine Stops?",
-          "views": "8,439 views (Live RSS)",
-          "url": "https://www.youtube.com/watch?v=aww3BFi4zJg",
+          "date": "2026-12-16",
+          "video_id": "lmHmcM42Q5M",
+          "title": "Is This Leg Press PR Worth $100",
+          "views": "5,057 views (Live RSS)",
+          "url": "https://www.youtube.com/watch?v=lmHmcM42Q5M",
           "matched_keywords": [],
           "protocol_takeaway": "Auto-synced via GitHub Actions RSS (General Channel Drop)."
         },
         {
-          "date": "2026-12-13",
-          "video_id": "mD0fxn0ks5A",
-          "title": "How Did a Climber Keep Up With the World\u2019s Strongest Man?",
-          "views": "44,823 views (Live RSS)",
-          "url": "https://www.youtube.com/watch?v=mD0fxn0ks5A",
-          "matched_keywords": [],
-          "protocol_takeaway": "Auto-synced via GitHub Actions RSS (General Channel Drop)."
-        },
-        {
-          "date": "2026-12-12",
-          "video_id": "ryYs_S_l3jA",
-          "title": "Extra Protein Doesn't Turn Into Fat",
-          "views": "19,214 views (Live RSS)",
-          "url": "https://www.youtube.com/watch?v=ryYs_S_l3jA",
+          "date": "2026-12-16",
+          "video_id": "Nq-c5G1u5wk",
+          "title": "Nobody Accidentally Trains Like Arnold",
+          "views": "29,325 views (Live RSS)",
+          "url": "https://www.youtube.com/watch?v=Nq-c5G1u5wk",
           "matched_keywords": [
-            "protein"
+            "train"
           ],
-          "protocol_takeaway": "Auto-synced via GitHub Actions RSS (protein)."
+          "protocol_takeaway": "Auto-synced via GitHub Actions RSS (train)."
         },
         {
-          "date": "2026-12-12",
-          "video_id": "Ilg6t2UFG6g",
-          "title": "Can Fast Food Fit Your Diet?",
-          "views": "49,820 views (Live RSS)",
-          "url": "https://www.youtube.com/watch?v=Ilg6t2UFG6g",
+          "date": "2026-12-15",
+          "video_id": "d7pFIKf0Cn4",
+          "title": "Too Much Muscle Can Shorten Your Life!",
+          "views": "19,290 views (Live RSS)",
+          "url": "https://www.youtube.com/watch?v=d7pFIKf0Cn4",
           "matched_keywords": [],
           "protocol_takeaway": "Auto-synced via GitHub Actions RSS (General Channel Drop)."
         },
         {
-          "date": "2026-12-11",
-          "video_id": "7SOaAZGqOHE",
-          "title": "How Much Weight Is He Actually Lifting",
-          "views": "67,653 views (Live RSS)",
-          "url": "https://www.youtube.com/watch?v=7SOaAZGqOHE",
+          "date": "2026-12-15",
+          "video_id": "GbLxq5AmUtw",
+          "title": "Insane... Bicep Curl?",
+          "views": "67,967 views (Live RSS)",
+          "url": "https://www.youtube.com/watch?v=GbLxq5AmUtw",
+          "matched_keywords": [],
+          "protocol_takeaway": "Auto-synced via GitHub Actions RSS (General Channel Drop)."
+        },
+        {
+          "date": "2026-12-14",
+          "video_id": "gk_WdeFYnAM",
+          "title": "Loading the Bar Was the Workout",
+          "views": "46,186 views (Live RSS)",
+          "url": "https://www.youtube.com/watch?v=gk_WdeFYnAM",
           "matched_keywords": [],
           "protocol_takeaway": "Auto-synced via GitHub Actions RSS (General Channel Drop)."
         }
@@ -1199,51 +1194,53 @@
       ],
       "active_drops": [
         {
-          "date": "2026-12-13",
-          "video_id": "IheT9305ap4",
-          "title": "A REMINDER IS \ud83d\udd11",
-          "views": "2,657 views (Live RSS)",
-          "url": "https://www.youtube.com/watch?v=IheT9305ap4",
+          "date": "2026-12-16",
+          "video_id": "_OfwGrMcV7Q",
+          "title": "MAKE 2027 YOUR YEAR \ud83d\udcaa\ud83d\udcaa\ud83d\udcaa",
+          "views": "273 views (Live RSS)",
+          "url": "https://www.youtube.com/watch?v=_OfwGrMcV7Q",
           "matched_keywords": [],
           "protocol_takeaway": "Auto-synced via GitHub Actions RSS (General Channel Drop)."
         },
         {
-          "date": "2026-12-13",
-          "video_id": "fztgxgAgtrM",
-          "title": "IMPERFECTION PART OF PROCESS\u203c\ufe0f",
-          "views": "2,118 views (Live RSS)",
-          "url": "https://www.youtube.com/watch?v=fztgxgAgtrM",
+          "date": "2026-12-16",
+          "video_id": "S3y4fbTDJ14",
+          "title": "YOU DON\u2019T NEED A LOT OF WEIGHT \ud83d\ude05",
+          "views": "1,171 views (Live RSS)",
+          "url": "https://www.youtube.com/watch?v=S3y4fbTDJ14",
           "matched_keywords": [],
           "protocol_takeaway": "Auto-synced via GitHub Actions RSS (General Channel Drop)."
         },
         {
-          "date": "2026-12-13",
-          "video_id": "d5HM20ytk6s",
-          "title": "NEW BAR & PLATES \ud83d\ude0d",
-          "views": "8,824 views (Live RSS)",
-          "url": "https://www.youtube.com/watch?v=d5HM20ytk6s",
+          "date": "2026-12-16",
+          "video_id": "b2p1WpUE_QA",
+          "title": "HOW TO GET BACK INTO IT\u203c\ufe0f",
+          "views": "2,918 views (Live RSS)",
+          "url": "https://www.youtube.com/watch?v=b2p1WpUE_QA",
           "matched_keywords": [],
           "protocol_takeaway": "Auto-synced via GitHub Actions RSS (General Channel Drop)."
         },
         {
-          "date": "2026-12-12",
-          "video_id": "t18UZOZ9Vwo",
-          "title": "FITNESS STRATEGY 2027\u2049\ufe0f",
-          "views": "9,525 views (Live RSS)",
-          "url": "https://www.youtube.com/watch?v=t18UZOZ9Vwo",
-          "matched_keywords": [],
-          "protocol_takeaway": "Auto-synced via GitHub Actions RSS (General Channel Drop)."
-        },
-        {
-          "date": "2026-12-11",
-          "video_id": "7EZfZ39WqNc",
-          "title": "3 EXERCISES FOR STRONG LEGS :)",
-          "views": "38,153 views (Live RSS)",
-          "url": "https://www.youtube.com/watch?v=7EZfZ39WqNc",
+          "date": "2026-12-16",
+          "video_id": "ZvOV6UqjBZo",
+          "title": "JUST 2 BACK EXERCISES \u26a1\ufe0f",
+          "views": "4,617 views (Live RSS)",
+          "url": "https://www.youtube.com/watch?v=ZvOV6UqjBZo",
           "matched_keywords": [
             "exercises"
           ],
           "protocol_takeaway": "Auto-synced via GitHub Actions RSS (exercises)."
+        },
+        {
+          "date": "2026-12-15",
+          "video_id": "Cfb7sYXWeXY",
+          "title": "SOBER FITNESS IS INDEPENDENT (THANK YOU) \ud83e\udd1d",
+          "views": "3,155 views (Live RSS)",
+          "url": "https://www.youtube.com/watch?v=Cfb7sYXWeXY",
+          "matched_keywords": [
+            "sober"
+          ],
+          "protocol_takeaway": "Auto-synced via GitHub Actions RSS (sober)."
         }
       ]
     }
