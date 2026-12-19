@@ -1,0 +1,9 @@
+{
+  "install": "echo \"Zero-dependency static dashboard ready\"",
+  "terminals": [
+    {
+      "name": "web",
+      "command": "python3 -m http.server 3000 --bind 0.0.0.0"
+    }
+  ]
+}
